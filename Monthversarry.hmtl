@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy 3rd Monthversary 💖</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@500&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ff9ad5, #ffc3e6);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Quicksand', sans-serif;
+      overflow: hidden;
+      padding: 15px;
+    }
+
+    .flower {
+      position: fixed;
+      top: -10%;
+      font-size: 22px;
+      animation: fall linear infinite;
+      opacity: 0.8;
+      z-index: 1;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(120vh) rotate(360deg); }
+    }
+
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: white;
+      border-radius: 25px;
+      padding: 25px 20px;
+      text-align: center;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+      z-index: 10;
+    }
+
+    .heart {
+      font-size: 48px;
+      animation: beat 1s infinite;
+    }
+
+    @keyframes beat {
+      50% { transform: scale(1.2); }
+    }
+
+    h1 {
+      font-family: 'Pacifico', cursive;
+      color: #ff4fa3;
+      font-size: 26px;
+      margin: 10px 0;
+    }
+
+    h2 {
+      color: #ff6fb7;
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #ff4fa3;
+      color: white;
+      font-size: 15px;
+      cursor: pointer;
+    }
+
+    button:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- bunga jatuh -->
+  <div class="flower" style="left:10%; animation-duration:7s;">🌸</div>
+  <div class="flower" style="left:30%; animation-duration:9s;">🌷</div>
+  <div class="flower" style="left:50%; animation-duration:8s;">🌼</div>
+  <div class="flower" style="left:70%; animation-duration:10s;">🌺</div>
+  <div class="flower" style="left:90%; animation-duration:6s;">🌸</div>
+
+  <div class="card">
+    <div class="heart">💖</div>
+
+    <h1>Happy 3rd Monthversary</h1>
+    <h2>Oktavia Heni Punai 💕</h2>
+
+    <p>
+      Terima kasih sudah menemani aku selama 3 bulan ini.  
+      Aku minta maaf ya kalau aku masih banyak salah.  
+      Terima kasih sudah tetap sabar dan bertahan sama aku 💗
+    </p>
+
+    <audio id="lagu" loop>
+      <source src="somebodys-pleasure.mp3" type="audio/mpeg">
+    </audio>
+
+    <button onclick="playMusic()">Klik aku 💕</button>
+  </div>
+
+  <script>
+    function playMusic() {
+      document.getElementById("lagu").play();
+      alert("Aku sayang kamu 💖");
+    }
+  </script>
+
+</body>
+</html>
